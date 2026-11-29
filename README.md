@@ -4,16 +4,22 @@
 
 ![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-1e293b?style=flat-square) ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-1e293b?style=flat-square) ![Vanilla ES6 JS](https://img.shields.io/badge/Vanilla_ES6_JS-1e293b?style=flat-square) ![LocalStorage API](https://img.shields.io/badge/LocalStorage_API-1e293b?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-![AuraFit Official Banner](assets/banner.svg)
+![AuraFit Official Banner](docs/banner.svg)
 
 ## 📌 Executive Overview
 Responsive fitness dashboard featuring Mifflin-St Jeor TDEE calculations, hydration goals, exercise checklist tracking, and an interval HIIT workout timer backed by `localStorage`.
+
+### Key Features
+- Mifflin-St Jeor BMR & Total Daily Energy Expenditure (TDEE) calculator
+- Interactive HIIT workout interval timer with Web Audio cue transitions
+- Daily hydration intake tracker and exercise completion checklist
+- Persistent client-side state synced cleanly in `localStorage`
 
 ---
 
 ## 🏛️ System Architecture
 
-![AuraFit Architecture Diagram](assets/diagram.svg)
+![AuraFit Architecture Diagram](docs/diagram.svg)
 
 ---
 
@@ -21,7 +27,7 @@ Responsive fitness dashboard featuring Mifflin-St Jeor TDEE calculations, hydrat
 
 Below is a genuine live capture rendered from the running local application:
 
-![AuraFit Live Interface](assets/screenshot.png)
+![AuraFit Live Interface](docs/preview.png)
 
 ---
 
